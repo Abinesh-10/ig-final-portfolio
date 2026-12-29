@@ -1,0 +1,87 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <defs>
+    <radialGradient id="glow" cx="35%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#4ED9C9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#4ED9C9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E2230"/>
+      <stop offset="100%" stop-color="#0A1622"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="#10141C"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+
+  <!-- faint grid -->
+  <g stroke="#F0F6F8" stroke-opacity="0.04">
+    <path d="M100 0v600M200 0v600M300 0v600M400 0v600M500 0v600M600 0v600M700 0v600"/>
+    <path d="M0 100h800M0 200h800M0 300h800M0 400h800M0 500h800"/>
+  </g>
+
+  <!-- sonar rings -->
+  <g fill="none" stroke="#4ED9C9">
+    <circle cx="300" cy="310" r="60" stroke-opacity="0.5"/>
+    <circle cx="300" cy="310" r="120" stroke-opacity="0.3"/>
+    <circle cx="300" cy="310" r="185" stroke-opacity="0.18"/>
+    <circle cx="300" cy="310" r="255" stroke-opacity="0.09"/>
+  </g>
+
+  <!-- map panel -->
+  <g>
+    <rect x="80" y="90" width="440" height="440" rx="20" fill="url(#sea)" stroke="#F0F6F8" stroke-opacity="0.08"/>
+    <!-- India coast (top-left landmass) -->
+    <path d="M80 90h180c-10 40 18 60 6 95-14 40-58 48-92 78-28 25-60 24-94 18z" fill="#1E232C"/>
+    <path d="M80 90h180c-10 40 18 60 6 95-14 40-58 48-92 78-28 25-60 24-94 18z" fill="#4ED9C9" fill-opacity="0.05"/>
+    <!-- Sri Lanka coast (bottom-right landmass) -->
+    <path d="M520 380c-44-8-86 6-102 44-12 30 2 70 16 106h86z" fill="#1E232C"/>
+    <path d="M520 380c-44-8-86 6-102 44-12 30 2 70 16 106h86z" fill="#4ED9C9" fill-opacity="0.05"/>
+
+    <!-- IMBL dashed boundary -->
+    <path d="M110 470 Q 280 360 510 330" fill="none" stroke="#FF5C4D" stroke-width="3" stroke-dasharray="14 10"/>
+    <rect x="330" y="295" width="118" height="26" rx="13" fill="#FF5C4D" fill-opacity="0.15" stroke="#FF5C4D" stroke-opacity="0.6"/>
+    <text x="389" y="312" text-anchor="middle" font-size="12" fill="#FF8C80" letter-spacing="2">IMBL</text>
+
+    <!-- boat marker + pulse -->
+    <circle cx="300" cy="412" r="26" fill="#4ED9C9" fill-opacity="0.12"/>
+    <circle cx="300" cy="412" r="13" fill="#4ED9C9" fill-opacity="0.25"/>
+    <path d="M300 402l9 16h-18z" fill="#4ED9C9"/>
+    <!-- heading line toward boundary -->
+    <path d="M300 400V352" stroke="#4ED9C9" stroke-width="2" stroke-dasharray="3 5"/>
+  </g>
+
+  <!-- alert card -->
+  <g>
+    <rect x="430" y="120" width="290" height="120" rx="16" fill="#1E232C" stroke="#FF5C4D" stroke-opacity="0.5"/>
+    <circle cx="466" cy="156" r="14" fill="#FF5C4D" fill-opacity="0.18"/>
+    <text x="466" y="162" text-anchor="middle" font-size="15" fill="#FF5C4D">!</text>
+    <text x="492" y="152" font-size="16" fill="#F0F6F8" font-weight="bold">எல்லை எச்சரிக்கை</text>
+    <text x="492" y="172" font-size="11.5" fill="#F0F6F8" fill-opacity="0.55">Boundary 1.2 km ahead</text>
+    <rect x="452" y="192" width="118" height="28" rx="14" fill="#FF5C4D"/>
+    <text x="511" y="210" text-anchor="middle" font-size="11" fill="#10141C" font-weight="bold">TURN BACK</text>
+    <rect x="582" y="192" width="118" height="28" rx="14" fill="none" stroke="#F0F6F8" stroke-opacity="0.25"/>
+    <text x="641" y="210" text-anchor="middle" font-size="11" fill="#F0F6F8" fill-opacity="0.7">DISMISS</text>
+  </g>
+
+  <!-- status chips -->
+  <g font-size="11" letter-spacing="1">
+    <rect x="430" y="270" width="150" height="30" rx="15" fill="#4ED9C9" fill-opacity="0.1" stroke="#4ED9C9" stroke-opacity="0.4"/>
+    <circle cx="450" cy="285" r="4" fill="#4ED9C9"/>
+    <text x="462" y="289" fill="#4ED9C9">GPS · ACTIVE</text>
+    <rect x="592" y="270" width="128" height="30" rx="15" fill="#F0F6F8" fill-opacity="0.05" stroke="#F0F6F8" stroke-opacity="0.15"/>
+    <circle cx="612" cy="285" r="4" fill="#E9FF54"/>
+    <text x="624" y="289" fill="#F0F6F8" fill-opacity="0.7">OFFLINE OK</text>
+  </g>
+
+  <!-- title -->
+  <text x="430" y="350" font-size="26" fill="#F0F6F8" font-weight="bold">Elleye Alert</text>
+  <text x="430" y="374" font-size="13" fill="#F0F6F8" fill-opacity="0.5">Maritime safety · works with zero network</text>
+
+  <!-- compass -->
+  <g transform="translate(660,470)">
+    <circle r="44" fill="none" stroke="#F0F6F8" stroke-opacity="0.15"/>
+    <circle r="2.5" fill="#4ED9C9"/>
+    <path d="M0 -30 L8 8 L0 2 L-8 8 Z" fill="#4ED9C9" fill-opacity="0.8"/>
+    <text y="-52" text-anchor="middle" font-size="11" fill="#F0F6F8" fill-opacity="0.4">N</text>
+  </g>
+</svg>

@@ -1,0 +1,98 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg" font-family="Arial, sans-serif">
+  <defs>
+    <radialGradient id="glow" cx="70%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#E9FF54" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#E9FF54" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="#10141C"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+
+  <!-- window chrome -->
+  <rect x="60" y="60" width="680" height="480" rx="18" fill="#151A22" stroke="#F0F6F8" stroke-opacity="0.08"/>
+  <circle cx="92" cy="92" r="5" fill="#FF5C4D"/>
+  <circle cx="112" cy="92" r="5" fill="#E9FF54"/>
+  <circle cx="132" cy="92" r="5" fill="#4ED9C9"/>
+  <text x="170" y="97" font-size="13" fill="#F0F6F8" fill-opacity="0.6" letter-spacing="3">SENTINEL — SOC TRIAGE</text>
+  <rect x="600" y="78" width="116" height="28" rx="14" fill="#E9FF54" fill-opacity="0.12" stroke="#E9FF54" stroke-opacity="0.5"/>
+  <circle cx="620" cy="92" r="4" fill="#E9FF54"/>
+  <text x="632" y="96" font-size="11" fill="#E9FF54">LIVE FEED</text>
+
+  <!-- divider -->
+  <path d="M60 118h680" stroke="#F0F6F8" stroke-opacity="0.08"/>
+  <path d="M450 118v422" stroke="#F0F6F8" stroke-opacity="0.08"/>
+
+  <!-- alert queue -->
+  <text x="92" y="152" font-size="11" fill="#F0F6F8" fill-opacity="0.45" letter-spacing="2">ALERT QUEUE · 47 OPEN</text>
+
+  <!-- row 1: critical -->
+  <rect x="84" y="168" width="340" height="62" rx="12" fill="#1E232C" stroke="#FF5C4D" stroke-opacity="0.45"/>
+  <circle cx="108" cy="199" r="6" fill="#FF5C4D"/>
+  <rect x="126" y="184" width="170" height="9" rx="4.5" fill="#F0F6F8" fill-opacity="0.7"/>
+  <rect x="126" y="202" width="120" height="7" rx="3.5" fill="#F0F6F8" fill-opacity="0.25"/>
+  <rect x="362" y="186" width="46" height="24" rx="12" fill="#FF5C4D"/>
+  <text x="385" y="202" text-anchor="middle" font-size="11" fill="#10141C" font-weight="bold">P1</text>
+
+  <!-- row 2: high -->
+  <rect x="84" y="242" width="340" height="62" rx="12" fill="#1E232C"/>
+  <circle cx="108" cy="273" r="6" fill="#FF9D3D"/>
+  <rect x="126" y="258" width="195" height="9" rx="4.5" fill="#F0F6F8" fill-opacity="0.55"/>
+  <rect x="126" y="276" width="100" height="7" rx="3.5" fill="#F0F6F8" fill-opacity="0.2"/>
+  <rect x="362" y="260" width="46" height="24" rx="12" fill="#FF9D3D" fill-opacity="0.85"/>
+  <text x="385" y="276" text-anchor="middle" font-size="11" fill="#10141C" font-weight="bold">P2</text>
+
+  <!-- row 3: medium -->
+  <rect x="84" y="316" width="340" height="62" rx="12" fill="#1E232C"/>
+  <circle cx="108" cy="347" r="6" fill="#E9FF54"/>
+  <rect x="126" y="332" width="150" height="9" rx="4.5" fill="#F0F6F8" fill-opacity="0.5"/>
+  <rect x="126" y="350" width="135" height="7" rx="3.5" fill="#F0F6F8" fill-opacity="0.2"/>
+  <rect x="362" y="334" width="46" height="24" rx="12" fill="#E9FF54" fill-opacity="0.8"/>
+  <text x="385" y="350" text-anchor="middle" font-size="11" fill="#10141C" font-weight="bold">P3</text>
+
+  <!-- row 4: low (deduped) -->
+  <rect x="84" y="390" width="340" height="62" rx="12" fill="#1E232C" fill-opacity="0.6"/>
+  <circle cx="108" cy="421" r="6" fill="#4ED9C9" fill-opacity="0.7"/>
+  <rect x="126" y="406" width="180" height="9" rx="4.5" fill="#F0F6F8" fill-opacity="0.35"/>
+  <rect x="126" y="424" width="90" height="7" rx="3.5" fill="#F0F6F8" fill-opacity="0.15"/>
+  <text x="385" y="426" text-anchor="middle" font-size="10" fill="#4ED9C9" fill-opacity="0.8">noise</text>
+
+  <!-- row 5 faded -->
+  <rect x="84" y="464" width="340" height="50" rx="12" fill="#1E232C" fill-opacity="0.35"/>
+  <circle cx="108" cy="489" r="6" fill="#F0F6F8" fill-opacity="0.15"/>
+  <rect x="126" y="484" width="160" height="8" rx="4" fill="#F0F6F8" fill-opacity="0.15"/>
+
+  <!-- AI triage panel -->
+  <text x="478" y="152" font-size="11" fill="#F0F6F8" fill-opacity="0.45" letter-spacing="2">AI TRIAGE</text>
+
+  <!-- provider chips -->
+  <rect x="478" y="166" width="74" height="26" rx="13" fill="#E9FF54" fill-opacity="0.12" stroke="#E9FF54" stroke-opacity="0.5"/>
+  <text x="515" y="183" text-anchor="middle" font-size="10.5" fill="#E9FF54">CLAUDE</text>
+  <rect x="560" y="166" width="64" height="26" rx="13" fill="none" stroke="#F0F6F8" stroke-opacity="0.18"/>
+  <text x="592" y="183" text-anchor="middle" font-size="10.5" fill="#F0F6F8" fill-opacity="0.5">GROQ</text>
+  <rect x="632" y="166" width="74" height="26" rx="13" fill="none" stroke="#F0F6F8" stroke-opacity="0.18"/>
+  <text x="669" y="183" text-anchor="middle" font-size="10.5" fill="#F0F6F8" fill-opacity="0.5">GEMINI</text>
+
+  <!-- streaming analysis card -->
+  <rect x="478" y="208" width="234" height="160" rx="14" fill="#1E232C"/>
+  <text x="498" y="236" font-size="11" fill="#E9FF54" letter-spacing="1">ANALYSIS · streaming</text>
+  <rect x="498" y="252" width="194" height="7" rx="3.5" fill="#F0F6F8" fill-opacity="0.4"/>
+  <rect x="498" y="268" width="170" height="7" rx="3.5" fill="#F0F6F8" fill-opacity="0.32"/>
+  <rect x="498" y="284" width="186" height="7" rx="3.5" fill="#F0F6F8" fill-opacity="0.26"/>
+  <rect x="498" y="300" width="120" height="7" rx="3.5" fill="#F0F6F8" fill-opacity="0.2"/>
+  <rect x="622" y="297" width="10" height="12" fill="#E9FF54">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+  <!-- correlation tag -->
+  <rect x="498" y="326" width="176" height="24" rx="12" fill="#4ED9C9" fill-opacity="0.1" stroke="#4ED9C9" stroke-opacity="0.4"/>
+  <text x="586" y="342" text-anchor="middle" font-size="10" fill="#4ED9C9">↳ correlated · 3 incidents</text>
+
+  <!-- verdict -->
+  <rect x="478" y="386" width="234" height="76" rx="14" fill="#FF5C4D" fill-opacity="0.1" stroke="#FF5C4D" stroke-opacity="0.5"/>
+  <text x="498" y="414" font-size="11" fill="#F0F6F8" fill-opacity="0.5" letter-spacing="2">CLASSIFICATION</text>
+  <text x="498" y="442" font-size="19" fill="#FF5C4D" font-weight="bold">CRITICAL → ESCALATE</text>
+
+  <!-- latency stat -->
+  <text x="478" y="498" font-size="11" fill="#F0F6F8" fill-opacity="0.4">time-to-triage</text>
+  <text x="478" y="522" font-size="22" fill="#E9FF54" font-weight="bold">−68%</text>
+</svg>
